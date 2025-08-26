@@ -1,0 +1,31 @@
+vectorstore:
+  persist_dir: ${VECTORSTORE_DIR}
+  collection_name: ${COLLECTION_NAME}
+
+embedding:
+  backend: ${EMBEDDINGS_BACKEND}
+  openai:
+    model: "text-embedding-3-large"
+  huggingface:
+    model: ${HF_MODEL}
+
+chunking:
+  chunk_size: ${CHUNK_SIZE}
+  chunk_overlap: ${CHUNK_OVERLAP}
+
+retrieval:
+  k: 5
+  search_type: "similarity"
+  mmr_lambda: 0.5
+
+generation:
+  model: "gpt-4o-mini"
+  prompt_template: |
+    Answer the question based on the following context.
+    ---
+    Context:
+    {context}
+    ---
+    Question: {question}
+    ---
+    Answer:

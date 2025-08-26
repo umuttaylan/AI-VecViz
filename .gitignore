@@ -1,0 +1,24 @@
+# venv
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Env & configs
+.env
+*.yaml~
+
+# Data / Vectorstore
+data/processed/*
+vectorstore/
+vector_db/
